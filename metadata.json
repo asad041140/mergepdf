@@ -1,0 +1,6 @@
+{
+  "name": "MergePDF",
+  "description": "Fast, private, browser-based PDF merger powered by client-side document processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
